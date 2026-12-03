@@ -8,7 +8,8 @@
     "description": "Client-side inventory sorting and management mod for Minecraft Bedrock Edition, built on LeviLamina.",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ]
   },
   "variants": [
